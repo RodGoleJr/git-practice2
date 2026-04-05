@@ -1,0 +1,18 @@
+Sub submitData()
+	Dim wsForm As Worksheet
+	Dim wsDashBoard As Worksheet
+	Dim nextRow As Long
+
+	Set wsForm = ThisWorkbook.Sheets("Form")
+	Set wsDashBoard = ThisWorkbook.Sheets("Dashboard")
+
+	If wsForm.Range("D6")="" Or wsForm.Range("D8")="" Then
+	Msgbox "Oops! You need to fill in all data", vbExclamation, "Incomplete Data"
+	Exit Sub
+	End If
+
+	If  
+End Sub
+
+Sub newCommand()
+Exit Sub
